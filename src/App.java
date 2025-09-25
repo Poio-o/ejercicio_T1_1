@@ -1,5 +1,12 @@
 public class App {
+
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+
+        String nombre = "Miguel";
+        String apellido1 = "Trujillo";
+        String apellido2 = "Rojas";
+
+
+        System.out.println(nombre+" "+apellido1+" "+apellido2);
     }
 }
